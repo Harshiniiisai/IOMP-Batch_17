@@ -1,1 +1,2 @@
 # IOMP-Batch_17
+AI-Based E-Governance System is a smart digital platform designed to improve the delivery of government services using Artificial Intelligence. It helps citizens access services, submit requests, and get instant responses through an AI-powered system. The project aims to enhance efficiency, transparency, and security in government operations by reducing manual work and improving service speed.
